@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: elegant-fermat-b659f92901-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: elegant-fermat-b659f92901
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
